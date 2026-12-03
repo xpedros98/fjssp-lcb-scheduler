@@ -1,0 +1,256 @@
+{
+	"Ts": 600,
+	"lines": [
+		{
+			"id": 0,
+			"name": "A1",
+			"processes": [
+				"A"
+			],
+			"speed": 40000,
+			"cost": 1,
+			"in_stores": [0,1,2,3,4],
+			"out_stores": [5,6]
+		},
+		{
+			"id": 1,
+			"name": "A2",
+			"processes": [
+				"A"
+			],
+			"speed": 60000,
+			"cost": 2,
+			"in_stores": [0,1,2,3,4],
+			"out_stores": [7,8]
+		},
+		{
+			"id": 2,
+			"name": "B1",
+			"processes": [
+				"B"
+			],
+			"speed": 20000,
+			"cost": 1,
+			"in_stores": [5,6,7,8],
+			"out_stores": [9,10,11]
+		},
+		{
+			"id": 3,
+			"name": "B2",
+			"processes": [
+				"B"
+			],
+			"speed": 60000,
+			"cost": 3,
+			"in_stores": [5,6,7,8],
+			"out_stores": [11,12,13]
+		},
+		{
+			"id": 4,
+			"name": "C1",
+			"processes": [
+				"C"
+			],
+			"speed": 20000,
+			"cost": 1,
+			"in_stores": [10,11,12],
+			"out_stores": [14,15]
+		}
+	],
+	"stores": [
+		{
+			"id": 0,
+			"name": "01",
+			"products": ["1"],
+			"curr_product": "1",
+			"curr_capacity": 1000000,
+			"max_capacity": 1000000,
+			"is_special": 0
+		},
+		{
+			"id": 1,
+			"name": "02",
+			"products": ["2"],
+			"curr_product": "2",
+			"curr_capacity": 1000000,
+			"max_capacity": 1000000,
+			"is_special": 0
+		},
+		{
+			"id": 2,
+			"name": "03",
+			"products": ["3"],
+			"curr_product": "3",
+			"curr_capacity": 1000000,
+			"max_capacity": 1000000,
+			"is_special": 0
+		},
+		{
+			"id": 3,
+			"name": "04",
+			"products": ["4"],
+			"curr_product": "4",
+			"curr_capacity": 1000000,
+			"max_capacity": 1000000,
+			"is_special": 0
+		},
+		{
+			"id": 4,
+			"name": "05",
+			"products": ["5"],
+			"curr_product": "5",
+			"curr_capacity": 1000000,
+			"max_capacity": 1000000,
+			"is_special": 0
+		},
+		{
+			"id": 5,
+			"name": "B1",
+			"products": ["1", "2", "3", "4", "5"],
+			"curr_product": "-1",
+			"curr_capacity": 0,
+			"max_capacity": 60000,
+			"is_special": 0
+		},
+		{
+			"id": 6,
+			"name": "B2",
+			"products": ["1", "2", "3", "4", "5"],
+			"curr_product": "-1",
+			"curr_capacity": 0,
+			"max_capacity": 60000,
+			"is_special": 0
+		},
+		{
+			"id": 7,
+			"name": "B3",
+			"products": ["1", "2", "3", "4", "5"],
+			"curr_product": "-1",
+			"curr_capacity": 0,
+			"max_capacity": 60000,
+			"is_special": 0
+		},
+		{
+			"id": 8,
+			"name": "B4",
+			"products": ["1", "2", "3", "4", "5"],
+			"curr_product": "-1",
+			"curr_capacity": 0,
+			"max_capacity": 60000,
+			"is_special": 0
+		},
+		{
+			"id": 9,
+			"name":"B5",
+			"products": ["1", "2", "3", "4", "5"],
+			"curr_product":"-1",
+			"curr_capacity":0,
+			"max_capacity":60000,
+			"is_special":0
+		},
+		{
+			"id": 10,
+			"name":"B6",
+			"products": ["1", "2", "3", "4", "5"],
+			"curr_product":"-1",
+			"curr_capacity":0,
+			"max_capacity":60000,
+			"is_special":0
+		},
+		{
+			"id": 11,
+			"name":"B7",
+			"products": ["1", "2", "3", "4", "5"],
+			"curr_product":"-1",
+			"curr_capacity":0,
+			"max_capacity":60000,
+			"is_special":0
+		},
+		{
+			"id": 12,
+			"name":"B8",
+			"products": ["1", "2", "3", "4", "5"],
+			"curr_product":"-1",
+			"curr_capacity":0,
+			"max_capacity":60000,
+			"is_special":0
+		},
+		{
+			"id": 13,
+			"name":"B9",
+			"products": ["1", "2", "3", "4", "5"],
+			"curr_product":"-1",
+			"curr_capacity":0,
+			"max_capacity":60000,
+			"is_special":0
+		},
+		{
+			"id": 14,
+			"name":"B10",
+			"products": ["1", "2", "3", "4", "5"],
+			"curr_product":"-1",
+			"curr_capacity":0,
+			"max_capacity":60000,
+			"is_special":0
+		},
+		{
+			"id": 15,
+			"name":"B11",
+			"products": ["1", "2", "3", "4", "5"],
+			"curr_product":"-1",
+			"curr_capacity":0,
+			"max_capacity":60000,
+			"is_special":0
+		}
+	],
+	"formulas": {
+		"1": {
+			"A": [
+				"DEL"
+			],
+			"DEL": []
+		},
+		"2": {
+			"A": [
+				"B"
+			],
+			"B": [
+				"DEL"
+			],
+			"DEL": []
+		},
+		"3": {
+			"A": [
+				"B"
+			],
+			"B": [
+				"C"
+			],
+			"C": [
+				"DEL"
+			],
+			"DEL": []
+		},
+		"4": {
+			"A": [
+				"B"
+			],
+			"B": [
+				"DEL"
+			],
+			"DEL": []
+		},
+		"5": {
+			"A": [
+				"B"
+			],
+			"B": [
+				"C"
+			],
+			"C": [
+				"DEL"
+			],
+			"DEL": []
+		}
+	}
+}

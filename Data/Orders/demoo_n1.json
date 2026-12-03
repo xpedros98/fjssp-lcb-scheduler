@@ -1,0 +1,10 @@
+{
+  "orders": [
+    {
+      "request_date": "2025-01-01T08:00:00",
+      "delivery_date": "2025-01-01T15:00:00",
+      "quantity": 35000.0,
+      "product": 1
+    }
+  ]
+}

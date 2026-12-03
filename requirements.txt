@@ -1,0 +1,15 @@
+# Python 3.14 (tested). Versions are the tested versions.
+ortools==9.15.6755
+protobuf==6.33.6
+pandas==3.1.0
+numpy==2.5.4
+networkx==3.7
+pygad==3.9.2
+matplotlib==3.11.2
+grave==0.0.3
+svgpathtools==1.8.0
+svgpath2mpl==1.0.0
+colorama==0.4.6
+psutil==7.2.2
+ipython==9.18.1
+tzdata==2026.6
